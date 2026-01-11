@@ -1,0 +1,88 @@
+{
+  "info": {
+    "name": "Test",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Files",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "auth": {
+          "type": "noauth"
+        },
+        "description": "",
+        "url": {
+          "raw": "https://eff3b2bfe2de.ngrok-free.app/api/files/6ba7446e-9819-40f0-b796-09b307cad7df.pdf",
+          "protocol": "https",
+          "host": [
+            "eff3b2bfe2de",
+            "ngrok-free",
+            "app"
+          ],
+          "path": [
+            "api",
+            "files",
+            "6ba7446e-9819-40f0-b796-09b307cad7df.pdf"
+          ],
+          "query": [],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "Parse",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "auth": {
+          "type": "noauth"
+        },
+        "description": "",
+        "url": {
+          "raw": "https://eff3b2bfe2de.ngrok-free.app/api/forms/extract-data",
+          "protocol": "https",
+          "host": [
+            "eff3b2bfe2de",
+            "ngrok-free",
+            "app"
+          ],
+          "path": [
+            "api",
+            "forms",
+            "extract-data"
+          ],
+          "query": [],
+          "variable": []
+        },
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "userId",
+              "value": "42",
+              "disabled": false,
+              "type": "default"
+            },
+            {
+              "key": "documentTitle",
+              "value": "Titre",
+              "disabled": false,
+              "type": "default"
+            },
+            {
+              "key": "file",
+              "value": [
+                "/Users/ilyasbenhammadi/Downloads/EDIT OoPdfFormExample.pdf"
+              ],
+              "disabled": false,
+              "type": "default"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "variable": []
+}
